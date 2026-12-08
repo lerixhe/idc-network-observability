@@ -270,9 +270,11 @@ h2 {
 	border: 1px solid var(--lp-border);
 	border-radius: var(--lp-radius);
 	background: var(--lp-surface);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
 	text-decoration: none;
 	transition:
-		transform 0.2s ease,
+		transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
 		border-color 0.2s ease,
 		box-shadow 0.2s ease,
 		background-color 0.2s ease;
@@ -294,6 +296,7 @@ h2 {
 	transform: translateY(-3px);
 	border-color: var(--lp-border-strong);
 	box-shadow: var(--lp-shadow);
+	background: color-mix(in srgb, var(--lp-surface-solid) 92%, var(--lp-accent) 8%);
 }
 
 .lp-card:hover::before {
@@ -502,13 +505,17 @@ h2 {
 	border: 1px solid var(--lp-border);
 	border-radius: var(--lp-radius);
 	background: var(--lp-surface);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
 	text-decoration: none;
 	transition:
 		border-color 0.2s ease,
-		box-shadow 0.2s ease;
+		box-shadow 0.2s ease,
+		transform 0.2s ease;
 }
 
 .lp-lab:hover {
+	transform: translateY(-2px);
 	border-color: var(--lp-border-strong);
 	box-shadow: var(--lp-shadow);
 }
