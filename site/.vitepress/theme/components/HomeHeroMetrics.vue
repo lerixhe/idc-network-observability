@@ -13,7 +13,7 @@ const { theme } = useData()
 const metrics = computed(() => {
 	const s = theme.value.idcStats
 	return [
-		{ value: s?.lessons ?? 0, label: '讲课时' },
+		{ value: s?.lessons ?? 0, label: '讲' },
 		{ value: s?.modules ?? 0, label: '大核心模块' },
 		{ value: s?.labs ?? 0, label: '个独立实验' },
 		{ value: 3, label: '套实战路径' },
